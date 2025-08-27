@@ -31,4 +31,6 @@ Add tasks with a title + optional description, mark them complete, or delete the
 ## Run it
 
 npm install
+
+
 npx expo start -c
